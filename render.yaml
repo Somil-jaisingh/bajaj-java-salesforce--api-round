@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: bfhl-api
+    env: java
+    buildCommand: mvn clean package -DskipTests
+    startCommand: java -jar target/bfhl-api-1.0.0.jar
+    envVars:
+      - key: APP_USER_FULL_NAME
+        value: john doe
+      - key: APP_USER_DOB
+        value: "17091999"
+      - key: APP_USER_EMAIL
+        value: john@xyz.com
+      - key: APP_USER_ROLL_NUMBER
+        value: ABCD123
+      - key: SERVER_PORT
+        value: "8080"
